@@ -1,0 +1,55 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.gradle-test-kit/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Local configuration files
+local.properties
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Kotlin specific
+*.kotlin_module
+
+# JDK specific
+out/
+
+# Generated files (e.g., for Shadow or Test reports)
+shadowJar/
+
+# Gradle / tool lock files in project root
+buildOutputCleanup.lock
+checksums.lock
+executionHistory.lock
+fileHashes.lock
+
+# IDE config in project root (if present)
+compiler.xml
+misc.xml
+
+# Additional OS cruft (optional, but common):
+.Spotlight-V100
+.Trashes
