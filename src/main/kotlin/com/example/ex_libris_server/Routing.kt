@@ -1,4 +1,4 @@
-package com.example.com
+package com.example.ex_libris_server
 
 import io.ktor.server.application.*
 import io.ktor.server.response.*

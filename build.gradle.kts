@@ -4,12 +4,16 @@ plugins {
     alias(ktorLibs.plugins.ktor)
 }
 
-group = "com.example.com"
+group = "com.example.ex_libris_server"
 version = "1.0.0-SNAPSHOT"
 
 application {
-    mainClass = "io.ktor.server.netty.EngineMain"
+    // Updated main class to the project package
+    mainClass.set("com.example.ex_libris_server.MainKt") // ApplicationKt
 }
+//application {
+//    mainClass = "io.ktor.server.netty.EngineMain"
+//}
 
 kotlin {
     jvmToolchain(21)
