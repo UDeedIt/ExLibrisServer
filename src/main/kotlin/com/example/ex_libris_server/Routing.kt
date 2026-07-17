@@ -9,5 +9,10 @@ fun Application.configureRouting() {
         get("/") {
             call.respondText("Hello, World!")
         }
+
+        // Health check endpoint for monitoring and automated checks.
+        get("/health") {
+            call.respondText("OK")
+        }
     }
 }
